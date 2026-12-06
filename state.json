@@ -2,9 +2,9 @@
  "ig_best": 5581,
  "ig_warned": true,
  "yt_best": 534,
- "yt_exact": 532,
- "yt_exact_day": "2026-12-03",
- "yt_offset": -1,
+ "yt_exact": 533,
+ "yt_exact_day": "2026-12-04",
+ "yt_offset": 0,
  "yt_public_by_day": {
   "2026-11-24": 361,
   "2026-11-25": 411,
